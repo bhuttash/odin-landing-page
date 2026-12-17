@@ -85,6 +85,7 @@ button {
 }
 
 .flex-column {
+    display: flex;
     flex-direction: column;
 }
 
@@ -94,7 +95,6 @@ button {
 
 .info {
     display: flex;
-    /* gap: 20px; */
     justify-content: space-evenly;
 }
 
@@ -112,4 +112,17 @@ button {
 
 .section-2 {
     background-color: #e5e7eb;
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 300;
+    font-style: italic;
+    display: flex;
+}
+
+.section-2 .text {
+    padding: 80px 20vw 0;
+}
+
+.signature {
+    align-items: flex-end;
 }
